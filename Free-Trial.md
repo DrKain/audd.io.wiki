@@ -28,4 +28,20 @@ audd.fromURL('https://audd.tech/example1.mp3').then(res => {
 Works exactly the same as the previous method, but the input is a file. The promise will be rejected if the file does not exist.  
 ```typescript  
 audd.fromFile('path/to/file'); 
-```
+```  
+  
+### audd.guessFromFile
+This is the method for recognition by humming/singing. We can't guarantee any accuracy for this method.
+```typescript
+audd.guessFromFile('path/to/file').then((res) => {
+    res.result.list.forEach((item) => {
+        console.log(`${item.title} by ${item.artist} (score: ${item.score})`);
+    });
+});
+```  
+  
+### audd.guessFromURL
+Works exactly the same as the previous method, but the input is a file. The promise will be rejected if the file does not exist.  
+```typescript  
+audd.guessFromURL('path/to/file'); 
+``` 
