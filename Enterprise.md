@@ -7,7 +7,7 @@ When you upload a file, The AudD servers think of it as a bunch of 18 seconds lo
 
 So if you want to recognize 18 seconds, then skip 54 seconds, then recognize 18 seconds again, skip 54 seconds again, etc., these parameters should be skip=3 and every=1. If you want to skip 108 seconds instead so it counts as 1 request per 126 seconds of audio, send skip=6 and every=1.
   
-This means if you upload a 2 minute audio file without using `skip` or `every`, you will use 7 of your requests.  
+**This means if you upload a 2 minute audio file without using `skip` or `every`, you will use 7 of your requests.**  
   
 ## Usage:  
 See [audd.io documentation](https://docs.audd.io/enterprise) for the enterprise endpoint  
