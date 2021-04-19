@@ -5,39 +5,16 @@ Your IDE should work with the interfaces to allow code completion, but this is h
   
 ```json
 {
-    "status": "success",
-    "result": {
-        "underground": "humming",
-        "humming": true,
-        "count": 5,
-        "list": [
-            {
-                "score": 79,
-                "artist": "Taylor Swift",
-                "title": "Last Christmas"
-            },
-            {
-                "score": 73,
-                "artist": "WHAM!",
-                "title": "LAST CHRISTMAS(PUDDING MIX)"
-            },
-            {
-                "score": 65,
-                "artist": "TAYLOR SWIFT",
-                "title": "LAST CHRISTMAS"
-            },
-            {
-                "score": 56,
-                "artist": "Rob Thomas",
-                "title": "Someday"
-            },
-            {
-                "score": 56,
-                "artist": "TANYA MARKOVA",
-                "title": "DISNEY"
-            }
-        ]
-    }
+  "status": "success",
+  "result": {
+    "artist": "Imagine Dragons",
+    "title": "Warriors",
+    "album": "Warriors",
+    "release_date": "2014-09-18",
+    "label": "Universal Music",
+    "timecode": "00:40",
+    "song_link": "https://lis.tn/Warriors"
+  }
 }
 ```  
 ## RecognizeWithOffset   
