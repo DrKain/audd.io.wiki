@@ -20,5 +20,36 @@ audd.enterprise.fromFile('test.mp3', { skip: 3, every: 1 }).then((res) => {
 });
 ```
 
-### [Example Response](https://github.com/DrKain/audd.io/wiki/Example-Responses#enterprise)  
+## Example Response  
+  
+```json
+{
+    "status": "success",
+    "result": [
+        {
+            "songs": [
+                {
+                    "artist": "Imagine Dragons",
+                    "title": "Warriors",
+                    "album": "Warriors",
+                    "release_date": "2014-09-18",
+                    "label": "Universal Music",
+                    "timecode": "00:40",
+                    "song_link": "https://lis.tn/Warriors"
+                },
+                {
+                    "artist": "Alan Walker",
+                    "title": "Faded",
+                    "album": "Faded",
+                    "release_date": "2016-02-12",
+                    "timecode": "02:59",
+                    "song_link": "https://youtu.be/60ItHLz5WEA"
+                }
+            ],
+            "offset": "00:00"
+        }
+    ],
+    "execution_time": "451.276339ms"
+}
+```
 
