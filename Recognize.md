@@ -20,4 +20,19 @@ audd.recognize.fromFile('path/to/test.mp3').then((res) => {
 });  
 ```  
   
-## [Example Response](https://github.com/DrKain/audd.io/wiki/Example-Responses#recognize)  
+## Example Response  
+  
+```json
+{
+  "status": "success",
+  "result": {
+    "artist": "Imagine Dragons",
+    "title": "Warriors",
+    "album": "Warriors",
+    "release_date": "2014-09-18",
+    "label": "Universal Music",
+    "timecode": "00:40",
+    "song_link": "https://lis.tn/Warriors"
+  }
+}
+```
