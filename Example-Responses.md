@@ -1,8 +1,8 @@
 Below is a list of JSON responses showing what sort of information to expect from each method.  
 Your IDE should work with the interfaces to allow code completion, but this is here in case it's not supported.  
 
-## Free/Trial  
-This is the sort of response you should expect from a successful response using the `fromFile` or `fromURL` methods on the `Audd` class.
+## Recognize  
+  
 ```json
 {
     "status": "success",
@@ -40,8 +40,8 @@ This is the sort of response you should expect from a successful response using 
     }
 }
 ```  
-## Free/Trial Guess  
-This is the sort of response you should expect from a successful response using the `guessFromFile` or `guessFromURL` methods on the `Audd` class.
+## RecognizeWithOffset   
+
 ```json  
 {
     "status": "success",
@@ -82,7 +82,7 @@ This is the sort of response you should expect from a successful response using 
 
   
 ## Enterprise  
-This is the sort of response you should expect from a successful response using the `fromFile` or `fromURL` methods on the `AuddEnterprise` class.
+  
 ```json  
 {
     "status": "success",
