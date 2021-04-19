@@ -20,4 +20,42 @@ audd.recognizeWithOffset.fromFile('path/to/test.mp3').then((res) => {
 }); 
 ```  
   
-## [Example Response](https://github.com/DrKain/audd.io/wiki/Example-Responses#recognizewithoffset)  
+## Example Response  
+  
+```json
+{
+    "status": "success",
+    "result": {
+        "underground": "humming",
+        "humming": true,
+        "count": 5,
+        "list": [
+            {
+                "score": 79,
+                "artist": "Taylor Swift",
+                "title": "Last Christmas"
+            },
+            {
+                "score": 73,
+                "artist": "WHAM!",
+                "title": "LAST CHRISTMAS(PUDDING MIX)"
+            },
+            {
+                "score": 65,
+                "artist": "TAYLOR SWIFT",
+                "title": "LAST CHRISTMAS"
+            },
+            {
+                "score": 56,
+                "artist": "Rob Thomas",
+                "title": "Someday"
+            },
+            {
+                "score": 56,
+                "artist": "TANYA MARKOVA",
+                "title": "DISNEY"
+            }
+        ]
+    }
+}
+```
