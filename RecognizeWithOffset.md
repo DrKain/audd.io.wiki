@@ -1,3 +1,5 @@
+This method is used to detect using singing or humming as a source. The response may not be accurate.
+
 ## fromURL
 Simply pass a URL as the first argument  
 
